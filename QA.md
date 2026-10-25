@@ -16,3 +16,13 @@ Browser checks used a desktop preview and a 390 × 844 phone viewport:
 - Contact URLs match the supplied email, LinkedIn and telephone details. The working footer design is preserved.
 
 Scope: browser QA was performed in the Codex in-app browser. This is not a cross-browser or real-device certification. ImageKit media and Google Fonts remain external delivery dependencies; original video delivery avoids the account's exhausted transformation allowance.
+
+## Follow-up: shaped overlap, fades and clarity
+
+- Production build and TypeScript checks pass after these edits (main JavaScript: 148.08 kB gzip).
+- The foreground is outside the clipped background viewport, with a real irregular underside. At the tested desktop boundary its image extends roughly 150 CSS pixels into the process section; the phone case extends about 95 pixels. Text remains below the artwork.
+- The final PNG's bottom row is fully transparent, and the sampled lower solid contour varies from y=791 to y=921. No rectangular crop or CSS bottom fade defines its silhouette.
+- Desktop card movement produces a real matrix3d rotation (observed about 6° on each axis), view-driven foil and separate artwork depth. Mobile rail still advances to 02/02 with no page overflow.
+- About's gradient ends at rgb(3,6,13), exactly matching the footer's background. Other differing section backgrounds also blend at their boundaries.
+- At a 1440px desktop viewport the footer canvas renders 1425 × 430 source pixels for a 1425px CSS width, versus approximately 475 columns previously. Canvas sampling uses smooth rendering and an adaptive maximum density to control work.
+- All three final ImageKit images loaded at their native dimensions: detailed background 1672 × 941, organic foreground 1672 × 941, transparent wordmark 2146 × 733. No portfolio errors were observed in browser logs.

@@ -366,25 +366,51 @@ function TiltCard({
   const reset = () => {
     ref.current?.style.setProperty("--rx", "0deg");
     ref.current?.style.setProperty("--ry", "0deg");
+    ref.current?.style.setProperty("--depth-x", "0px");
+    ref.current?.style.setProperty("--depth-y", "0px");
   };
+  useEffect(reset, [reduce]);
   return (
-    <div
-      ref={ref}
-      className={`tilt-card ${className}`}
-      onPointerMove={(e) => {
-        if (reduce || e.pointerType !== "mouse") return;
-        const r = e.currentTarget.getBoundingClientRect(),
-          x = (e.clientX - r.left) / r.width,
-          y = (e.clientY - r.top) / r.height;
-        ref.current?.style.setProperty("--rx", `${(0.5 - y) * 7}deg`);
-        ref.current?.style.setProperty("--ry", `${(x - 0.5) * 7}deg`);
-        ref.current?.style.setProperty("--shine-x", `${x * 100}%`);
-        ref.current?.style.setProperty("--shine-y", `${y * 100}%`);
-      }}
-      onPointerLeave={reset}
-    >
-      {children}
-      <div className="card-shine" aria-hidden="true" />
+    <div className="tilt-shell">
+      <div
+        ref={ref}
+        className={`tilt-card ${className}`}
+        onPointerMove={(event) => {
+          if (reduce || event.pointerType !== "mouse") return;
+          const rect =
+            event.currentTarget.parentElement!.getBoundingClientRect();
+          const x = Math.max(
+            0,
+            Math.min(1, (event.clientX - rect.left) / rect.width),
+          );
+          const y = Math.max(
+            0,
+            Math.min(1, (event.clientY - rect.top) / rect.height),
+          );
+          const ax = (0.5 - y) * 16,
+            ay = (x - 0.5) * 16;
+          const vx =
+            Math.sin((ay * Math.PI) / 180) * Math.cos((ax * Math.PI) / 180);
+          const vy = -Math.sin((ax * Math.PI) / 180);
+          const style = event.currentTarget.style;
+          style.setProperty("--rx", `${ax}deg`);
+          style.setProperty("--ry", `${ay}deg`);
+          style.setProperty("--shine-x", `${x * 100}%`);
+          style.setProperty("--shine-y", `${y * 100}%`);
+          style.setProperty(
+            "--foil-angle",
+            `${(Math.atan2(vy, vx) * 180) / Math.PI + 135}deg`,
+          );
+          style.setProperty("--depth-x", `${vx * 45}px`);
+          style.setProperty("--depth-y", `${vy * 45}px`);
+        }}
+        onPointerLeave={reset}
+        onPointerCancel={reset}
+      >
+        {children}
+        <div className="card-foil" aria-hidden="true" />
+        <div className="card-shine" aria-hidden="true" />
+      </div>
     </div>
   );
 }
@@ -1043,8 +1069,8 @@ function Parallax() {
         timeline
           .fromTo(
             ".landscape-back",
-            { yPercent: -8, scale: 1 },
-            { yPercent: 12, scale: 1.05 },
+            { y: -28, scale: 1 },
+            { y: 28, scale: 1.015 },
             0,
           )
           .fromTo(
@@ -1055,8 +1081,8 @@ function Parallax() {
           )
           .fromTo(
             ".landscape-front",
-            { yPercent: 17, scale: 1.02 },
-            { yPercent: -5, scale: 1.09 },
+            { y: desktop ? 60 : 30, scale: 1 },
+            { y: desktop ? -20 : -15, scale: 1.025 },
             0,
           );
       },
@@ -1071,28 +1097,30 @@ function Parallax() {
       className="parallax-scene"
       aria-label="Creative philosophy"
     >
-      <img
-        className="landscape-back"
-        data-parallax-layer="1"
-        src={data.parallax.background}
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-        onLoad={() => ScrollTrigger.refresh()}
-      />
-      <div className="landscape-overlay" />
-      <div className="parallax-copy wrap" data-parallax-layer="3">
-        <span className="eyebrow">A LITTLE CLARITY GOES A LONG WAY</span>
-        <h2>
-          Make the complex
-          <br />
-          <em>feel obvious.</em>
-        </h2>
-        <p>
-          The strongest creative makes
-          <br />
-          the next step feel natural.
-        </p>
+      <div className="parallax-viewport">
+        <img
+          className="landscape-back"
+          data-parallax-layer="1"
+          src={data.parallax.background}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          onLoad={() => ScrollTrigger.refresh()}
+        />
+        <div className="landscape-overlay" />
+        <div className="parallax-copy wrap" data-parallax-layer="3">
+          <span className="eyebrow">A LITTLE CLARITY GOES A LONG WAY</span>
+          <h2>
+            Make the complex
+            <br />
+            <em>feel obvious.</em>
+          </h2>
+          <p>
+            The strongest creative makes
+            <br />
+            the next step feel natural.
+          </p>
+        </div>
       </div>
       <img
         className="landscape-front"
@@ -1183,68 +1211,72 @@ function About() {
     return () => ctx.revert();
   }, [reduce]);
   return (
-    <section className="section wrap about-section" id="about">
-      <p className="eyebrow">
-        <span>05</span>STRATEGIST BY MIND. MAKER BY INSTINCT.
-      </p>
-      <div className="about-layout">
-        <div className="orb-stage" ref={near.ref}>
-          {near.visible && (
-            <Suspense
-              fallback={<div className="orb-placeholder" aria-hidden="true" />}
-            >
-              <KeycapOrb
-                motionPaused={reduce}
-                rings={7}
-                scale={0.78}
-                speed={0.45}
-                reflection={false}
-                height="clamp(280px, 34vw, 450px)"
-                onKeyPress={(key) =>
-                  setSkill(
-                    key.label === "EDIT"
-                      ? "Video editing: pacing, rhythm, and proof."
-                      : key.label === "ADS"
-                        ? "Creative strategy: a clear reason behind every frame."
-                        : "Design craft: make the idea easier to understand.",
-                  )
+    <section className="section about-section" id="about">
+      <div className="wrap">
+        <p className="eyebrow">
+          <span>05</span>STRATEGIST BY MIND. MAKER BY INSTINCT.
+        </p>
+        <div className="about-layout">
+          <div className="orb-stage" ref={near.ref}>
+            {near.visible && (
+              <Suspense
+                fallback={
+                  <div className="orb-placeholder" aria-hidden="true" />
                 }
-                aria-label="Interactive keycap orb. Drag to rotate or focus and use the arrow keys."
-              />
-            </Suspense>
-          )}
-          <div className="orb-caption">
-            <Rotate3D size={15} />
-            <span className="micro">DRAG TO EXPLORE / PRESS A KEY</span>
+              >
+                <KeycapOrb
+                  motionPaused={reduce}
+                  rings={7}
+                  scale={0.78}
+                  speed={0.45}
+                  reflection={false}
+                  height="clamp(280px, 34vw, 450px)"
+                  onKeyPress={(key) =>
+                    setSkill(
+                      key.label === "EDIT"
+                        ? "Video editing: pacing, rhythm, and proof."
+                        : key.label === "ADS"
+                          ? "Creative strategy: a clear reason behind every frame."
+                          : "Design craft: make the idea easier to understand.",
+                    )
+                  }
+                  aria-label="Interactive keycap orb. Drag to rotate or focus and use the arrow keys."
+                />
+              </Suspense>
+            )}
+            <div className="orb-caption">
+              <Rotate3D size={15} />
+              <span className="micro">DRAG TO EXPLORE / PRESS A KEY</span>
+            </div>
+            <p className="skill-feedback" aria-live="polite">
+              {skill}
+            </p>
           </div>
-          <p className="skill-feedback" aria-live="polite">
-            {skill}
-          </p>
-        </div>
-        <div className="about-copy">
-          <p ref={wordsRef} className="word-reveal">
-            {"I understand the strategy. And I know what it takes to make it real."
-              .split(" ")
-              .map((word, i) => (
-                <span className="reveal-word" key={i}>
-                  {word}{" "}
+          <div className="about-copy">
+            <p ref={wordsRef} className="word-reveal">
+              {"I understand the strategy. And I know what it takes to make it real."
+                .split(" ")
+                .map((word, i) => (
+                  <span className="reveal-word" key={i}>
+                    {word}{" "}
+                  </span>
+                ))}
+            </p>
+            <p>{data.profile.about}</p>
+            <div className="skill-pills">
+              {data.profile.skills.map((s) => (
+                <span className="glass" key={s}>
+                  {s}
                 </span>
               ))}
-          </p>
-          <p>{data.profile.about}</p>
-          <div className="skill-pills">
-            {data.profile.skills.map((s) => (
-              <span className="glass" key={s}>
-                {s}
-              </span>
-            ))}
+            </div>
+            <details className="tool-details">
+              <summary>
+                My everyday toolkit <Plus size={15} />
+              </summary>
+              <p>{data.profile.tools.join(" · ")}</p>
+            </details>
           </div>
-          <details className="tool-details">
-            <summary>
-              My everyday toolkit <Plus size={15} />
-            </summary>
-            <p>{data.profile.tools.join(" · ")}</p>
-          </details>
         </div>
       </div>
     </section>
@@ -1334,6 +1366,7 @@ function Contact() {
             motionPaused={reduce}
             height="clamp(250px, 30vw, 430px)"
             ridges={5}
+            pixel={1}
             drift={0.25}
           />
         </Suspense>

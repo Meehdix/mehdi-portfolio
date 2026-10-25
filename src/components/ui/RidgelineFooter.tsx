@@ -294,7 +294,10 @@ export default function RidgelineCanvas({
 
     const layout = () => {
       const rect = scene.getBoundingClientRect();
-      p = Math.max(1, Math.round(pixel));
+      p = Math.max(
+        Math.round(pixel) / Math.min(window.devicePixelRatio || 1, 1.5),
+        rect.width / 1800,
+      );
       cols = Math.max(8, Math.ceil(rect.width / p));
       rows = Math.max(8, Math.ceil(rect.height / p));
       canvas.width = cols;
@@ -481,7 +484,7 @@ export default function RidgelineCanvas({
       }
       // Full rate while revealing or under the pointer; the idle drift is slow
       // enough that every other frame reads the same.
-      if (busy() || now - lastDraw > 32) {
+      if ((busy() && now - lastDraw > 22) || now - lastDraw > 66) {
         draw(now);
         lastDraw = now;
       }
@@ -579,7 +582,7 @@ export default function RidgelineCanvas({
           bottom: 0,
           display: "block",
           maxWidth: "none",
-          imageRendering: "pixelated",
+          imageRendering: "auto",
           pointerEvents: "none",
         }}
       />

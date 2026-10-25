@@ -58,7 +58,7 @@
       "period": "Sep 2024 — Mar 2026",
       "startDate": "2024-09",
       "endDate": "2026-03",
-      "logo": "https://ik.imagekit.io/meehdi/manscaped3523.logowik.com.webp?updatedAt=1792871282391",
+      "logo": "https://ik.imagekit.io/meehdi/manscaped-transparent.png",
       "headline": "Make the first three seconds earn the next fifteen.",
       "summary": "A creative system built to counter ad fatigue, improve retention, and carry the promise of the ad through to the page.",
       "challenge": "Attention was being won and lost in different parts of the funnel. Opening frames, mid-video pacing, and landing-page messaging needed to work as one system.",
@@ -781,10 +781,10 @@
     "description": "The strongest creative makes the next step feel natural.",
     "generationTool": "Built-in image_gen",
     "generatedAt": "2026-10-25",
-    "background": "https://ik.imagekit.io/meehdi/parallax-background.png",
-    "foreground": "https://ik.imagekit.io/meehdi/parallax-foreground.png",
-    "backgroundFallback": "/assets/parallax-background.png",
-    "foregroundFallback": "/assets/parallax-foreground.png"
+    "background": "https://ik.imagekit.io/meehdi/parallax-background-detail.png",
+    "foreground": "https://ik.imagekit.io/meehdi/parallax-foreground-organic.png",
+    "backgroundFallback": "/assets/parallax-background-detail.png",
+    "foregroundFallback": "/assets/parallax-foreground-organic.png"
   },
   "provenance": {
     "confirmedBy": "User",

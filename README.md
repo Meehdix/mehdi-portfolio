@@ -23,7 +23,7 @@ The development URL is `http://127.0.0.1:5173/`. Build with `pnpm build`; previe
 - `src/components/ui/KeycapOrb.tsx`: the supplied WebGL keycap component adapted for a transparent section.
 - `src/components/ui/RidgelineFooter.tsx`: the supplied procedural mountains, adapted to navy. Footer layout is preserved.
 - `public/assets/portrait-silhouette.svg`: masks a matching portrait layer so the hero arcs pass behind the person.
-- `public/assets/parallax-foreground.png`: a real RGBA foreground, separate from the distant landscape.
+- `public/assets/parallax-foreground-organic.png`: a real RGBA foreground, separate from the distant landscape.
 
 The `@/components/ui` and `@/lib/utils` aliases and `components.json` follow the shadcn project structure. Tailwind CSS 4 is configured through Vite.
 
@@ -44,3 +44,9 @@ The owner explicitly requested the full animated experience. The header pause co
 `.openai/hosting.json` identifies this private Sites project and its static `dist` output. It contains no credentials. A source archive can also be deployed to any static Vite-compatible host. Sites access remains owner-private until the owner changes sharing.
 
 See `ASSET-NOTES.md` for the generated layered art and `QA.md` for checks performed.
+
+## Section transitions and clarity
+
+The scenic background is clipped independently; the foreground extends past the scene and over the process section. Its lower outline is a genuine irregular alpha contour, with a fully transparent final row. There is no rectangular bottom crop or gradient mask hiding it. The About section uses a full-width gradient ending at the exact footer background color. Impact and marquee colors also blend between sections.
+
+The final parallax plates are 1672 × 941; the restoration increased detail rather than producing a 4K master. Reduced scene overscan avoids the previous unnecessary enlargement. The mountain canvas now renders at about one CSS pixel per source pixel, with a density-aware cap, instead of stretching every source pixel across three CSS pixels.

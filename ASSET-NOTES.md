@@ -1,21 +1,27 @@
-# Generated art
+# Final generated assets — 25 October 2026
 
-Tool: built-in `image_gen.imagegen`. The original landscape was generated from a text brief; the two final plates were edits using that landscape as their reference. The transparent foreground was requested with `transparent_background: true` and verified as RGBA with alpha ranging from 0 to 255.
+Tool mode: built-in `image_gen.imagegen`, editing the supplied/local reference images. No CLI image API was used. Final files are copied into this project and uploaded to the owner's ImageKit library.
 
-## Final layers
+- `public/assets/parallax-background-detail.png`: 1672 × 941 RGB. https://ik.imagekit.io/meehdi/parallax-background-detail.png
+- `public/assets/parallax-foreground-organic.png`: 1672 × 941 RGBA. https://ik.imagekit.io/meehdi/parallax-foreground-organic.png
+- `public/assets/manscaped-transparent.png`: 2146 × 733 RGBA. https://ik.imagekit.io/meehdi/manscaped-transparent.png
 
-- Background: `public/assets/parallax-background.png`, 1672 × 941, RGB. CDN: https://ik.imagekit.io/meehdi/parallax-background.png
-- Foreground: `public/assets/parallax-foreground.png`, 1672 × 941, RGBA. CDN: https://ik.imagekit.io/meehdi/parallax-foreground.png
-- Original composite/reference: `public/assets/creative-landscape.png`. CDN: https://ik.imagekit.io/meehdi/creative-landscape.png
+The foreground has true alpha from 0 to 255, a fully transparent final row and a varied lower contour (sampled solid-edge heights 791–921). It overlaps the following section instead of being clipped at the scenic boundary. The title remains between the background and foreground. The logo also has true transparent alpha; CSS inverts the black lettering for the navy folder.
 
-The two final layers were uploaded to the owner's ImageKit library with the owner's explicit authorization. Local copies are included for portability.
+The restoration tool returned 1672 × 941 landscape plates despite the larger-resolution request. Clarity improvements come from restored detail and substantially less CSS enlargement. The footer mountains are procedural, not an image: their canvas now renders at roughly three times the previous linear resolution, subject to its 1800-column performance cap.
 
-## Reproduction briefs
+## Final prompt set
 
-Background edit: preserve the wide cinematic framing, deep navy sky and icy mountain horizon. Remove the silver ribbon and near foreground rocks. Reconstruct a quiet distant mountain basin with a reflective floor, generous dark sky above and no text.
+### Background detail restoration
 
-Foreground edit: isolate the large brushed silver ribbon arch on the right, its smaller connected ribbon toward the center, and the black/cobalt rocky ledge along the bottom. Remove all sky, distant mountains, water and atmospheric background to true transparent alpha. Keep the same 16:9 canvas placement, with the center and upper left transparent for the title. Do not paint a checkerboard.
+High-resolution restoration/upscale of the supplied navy landscape plate, for a large full-width desktop portfolio. Output the largest available wide 16:9 image, ideally 3840x2160 or larger. Preserve the exact scene, horizon location, mountain formations, cool navy palette, quiet sky and reflective basin. Restore crisp fine mountain ridges and realistic detailed rock/water textures; avoid smeared AI textures, halos, blurry oversharpening and compression artifacts. Keep the sky smooth and dark, with no added objects or typography. This is the BACKGROUND PLATE of a layered parallax composition; do not add silver ribbon forms or close-up foreground rocks.
 
-The website positions the title between these plates and moves all three layers at different rates. The foreground is not a duplicate background with a polygon clip.
+### Organic foreground
 
-The portraits and MANSCAPED logo are the owner's supplied assets. They were not regenerated. The portrait silhouette is an SVG composition mask; it does not alter the source portrait.
+Edit the exact transparent parallax foreground. The bottom of the rocky foreground must NOT be a straight rectangular crop and must NOT touch the canvas bottom. Give the rocky ledge a NATURAL IRREGULAR LOWER SILHOUETTE, a sinuous rugged craggy underside with uneven hanging rocks and soft atmospheric wisps tapering into real transparency. Like a sculptural rocky island or overhanging terrain, so this cutout can overlap the following website section. Leave the last 80 pixels along the bottom completely transparent, with the irregular rocky underside ending at different heights above that margin; no horizontal base, square border, pedestal or box. Preserve the silver ribbon arch at right and connected sweep across center, with detailed realistic brushed metal and deep navy/cobalt volcanic rocks. Preserve the transparent sky/center/left negative space. Make the terrain organic and elegant, no cartoon roots or foliage. True alpha everywhere outside metal/rock objects; no sky, background, checkerboard or words. Crisp high resolution, retain original wide 16:9 composition, maximum available output size.
+
+### Logo background removal
+
+Edit target: the supplied MANSCAPED wordmark image. Background removal only. Preserve the exact black MANSCAPED letterforms, kerning, proportions, cutouts, and small TM symbol. Remove every white background pixel to true transparent alpha, including the spaces and the holes inside letters. Crop the canvas close to the complete wordmark with a small even transparent margin. This is an exact brand asset cleanup, do not redesign or add any text, shadow, outline, glow, backdrop or other graphic. Output a clean flat black wordmark on a genuinely transparent background, no painted checkerboard.
+
+The portraits remain the original supplied images. Earlier composite and intermediate layer assets are retained as references and are not the final displayed parallax plates.
