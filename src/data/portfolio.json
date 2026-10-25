@@ -1,0 +1,804 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Mehdi Allem",
+    "legalName": "Allem Mehdi",
+    "role": "Creative Strategist",
+    "location": "Algeria",
+    "availability": "Open to creative strategy roles",
+    "email": "allemahmedelmehdi@gmail.com",
+    "phone": "+213564507370",
+    "linkedin": "https://www.linkedin.com/in/allem-mehdi/",
+    "bookingUrl": null,
+    "resumeUrl": null,
+    "yearsExperience": "5+",
+    "headline": [
+      "Human insight.",
+      "Creative instinct.",
+      "Measurable growth."
+    ],
+    "summary": "I turn customer understanding into performance creative. Strategy, production, and testing—connected from the first frame to the landing page.",
+    "about": "I’m a creative strategist with a production background. I connect the question behind the click with the craft in the creative, then use the numbers to decide what happens next.",
+    "skills": [
+      "Audience research",
+      "Creative strategy",
+      "Video editing",
+      "Graphic design",
+      "Conversion optimization",
+      "Creative testing"
+    ],
+    "tools": [
+      "Premiere Pro",
+      "CapCut",
+      "Midjourney",
+      "ElevenLabs",
+      "Motion",
+      "Triple Whale",
+      "Meta Ads",
+      "TikTok Ads",
+      "Notion",
+      "Airtable",
+      "GA4"
+    ]
+  },
+  "hero": {
+    "normal": "https://ik.imagekit.io/meehdi/normal.png?updatedAt=1792871089732",
+    "cybernetic": "https://ik.imagekit.io/meehdi/cybernetic.png?updatedAt=1792871092402",
+    "normalFallback": "/assets/normal.png",
+    "cyberneticFallback": "/assets/cybernetic.png",
+    "width": 1672,
+    "height": 941
+  },
+  "brands": [
+    {
+      "id": "MANSCAPED",
+      "name": "MANSCAPED",
+      "sector": "Grooming & personal care",
+      "role": "Creative Strategist",
+      "period": "Sep 2024 — Mar 2026",
+      "startDate": "2024-09",
+      "endDate": "2026-03",
+      "logo": "https://ik.imagekit.io/meehdi/manscaped3523.logowik.com.webp?updatedAt=1792871282391",
+      "headline": "Make the first three seconds earn the next fifteen.",
+      "summary": "A creative system built to counter ad fatigue, improve retention, and carry the promise of the ad through to the page.",
+      "challenge": "Attention was being won and lost in different parts of the funnel. Opening frames, mid-video pacing, and landing-page messaging needed to work as one system.",
+      "approach": [
+        "Rebuild opening frames around motion and a clear, customer-relevant hook.",
+        "Use tighter edit pacing and visual proof to sustain attention.",
+        "Match the ad’s angle to the landing-page headline and offer.",
+        "Test structured variants and diagnose the next bottleneck."
+      ],
+      "metrics": [
+        {
+          "label": "Store conversion",
+          "before": 1.96,
+          "after": 2.38,
+          "unit": "%",
+          "relativeChangePercent": 21.4,
+          "note": ""
+        },
+        {
+          "label": "3-second hook rate",
+          "before": 18.7,
+          "after": 31.2,
+          "unit": "%",
+          "relativeChangePercent": 66.8,
+          "note": ""
+        },
+        {
+          "label": "15-second hold rate",
+          "before": 11.8,
+          "after": 22.5,
+          "unit": "%",
+          "relativeChangePercent": 90.7,
+          "note": ""
+        },
+        {
+          "label": "Blended ROAS",
+          "before": 1.55,
+          "after": 2.2,
+          "unit": "×",
+          "relativeChangePercent": 41.9,
+          "note": ""
+        }
+      ],
+      "supportingResults": [
+        {
+          "label": "Structured variants / month",
+          "before": 4,
+          "after": 20,
+          "unit": "variants",
+          "note": "Reported change in monthly testing output; concepts and variants are distinct units.",
+          "beforeUnit": "concepts",
+          "afterUnit": "structured variants"
+        },
+        {
+          "label": "Primary video assets",
+          "value": 45,
+          "unit": "assets"
+        }
+      ]
+    },
+    {
+      "id": "Huel",
+      "name": "Huel",
+      "sector": "Complete nutrition",
+      "role": "Creative Strategist",
+      "period": "Feb 2021 — Sep 2024",
+      "startDate": "2021-02",
+      "endDate": "2024-09",
+      "logo": null,
+      "headline": "Turn a skeptical first look into a confident first order.",
+      "summary": "Creator-led proof and objection-aware creative for a product people needed to see, understand, and believe.",
+      "challenge": "Taste, texture, and replacing a familiar meal are personal objections. Polished product shots alone could not answer them.",
+      "approach": [
+        "Mine customer reviews and communities for the language behind hesitation.",
+        "Build creator-led taste tests and clear nutritional comparisons.",
+        "Carry the hook into above-the-fold product choices and bundle pricing.",
+        "Use isolated hook variants to make each test easier to learn from."
+      ],
+      "metrics": [
+        {
+          "label": "Cold-traffic conversion",
+          "before": 2.14,
+          "after": 2.5,
+          "unit": "%",
+          "relativeChangePercent": 16.8,
+          "note": ""
+        },
+        {
+          "label": "3-second hook rate",
+          "before": 17.5,
+          "after": 39.1,
+          "unit": "%",
+          "relativeChangePercent": 123.4,
+          "note": ""
+        },
+        {
+          "label": "Monthly paid-social spend",
+          "before": 40000,
+          "after": 280000,
+          "unit": "USD",
+          "relativeChangePercent": 600.0,
+          "note": "7× spend at 2.4× ROAS. $40k baseline derived from reported scale."
+        },
+        {
+          "label": "Customer acquisition cost",
+          "before": 100,
+          "after": 69,
+          "unit": "index",
+          "relativeChangePercent": -31,
+          "note": "Indexed to baseline = 100. Absolute CAC was not supplied."
+        }
+      ],
+      "supportingResults": [
+        {
+          "label": "Structured variants / month",
+          "before": 3,
+          "after": 18,
+          "unit": "variants",
+          "note": "Reported change in monthly testing output; concepts and variants are distinct units.",
+          "beforeUnit": "concepts",
+          "afterUnit": "structured variants"
+        },
+        {
+          "label": "Video assets",
+          "value": "60+",
+          "unit": "assets"
+        }
+      ]
+    }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Find the human truth.",
+      "short": "Research",
+      "description": "Read the reviews, listen to the objections, and look past demographic shorthand. The language customers already use becomes the raw material.",
+      "deliverable": "Audience insights + objection map",
+      "details": [
+        "Customer reviews & community threads",
+        "Competitor creative audit",
+        "Motivations, friction, and exact customer language"
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Give the idea a job.",
+      "short": "Brief",
+      "description": "Turn an insight into a clear hypothesis. Define the hook, the proof, the narrative, and what a successful test would teach us.",
+      "deliverable": "A testable creative brief",
+      "details": [
+        "One core hypothesis",
+        "Hook, body, and CTA directions",
+        "Success criteria before production"
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Build to learn faster.",
+      "short": "Produce & test",
+      "description": "Combine editing and design craft with modular production. Change deliberate variables so a result leads to a usable learning.",
+      "deliverable": "Concepts + controlled variants",
+      "details": [
+        "Creator-led and motion-first formats",
+        "Isolated hooks and message angles",
+        "Structured asset naming and testing"
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Let the evidence lead.",
+      "short": "Diagnose & iterate",
+      "description": "Read the hook, hold, click, and conversion story together. Fix the weakest part, carry forward the strongest insight, and repeat.",
+      "deliverable": "The next test, with a reason",
+      "details": [
+        "Attention and retention diagnostics",
+        "Ad-to-page message alignment",
+        "Iteration before creative fatigue"
+      ]
+    }
+  ],
+  "caseStudyNotes": {
+    "MANSCAPED": {
+      "hypothesis": "A clearer motion-first hook, supported by faster proof-led pacing and a matching landing-page promise, will improve attention and conversion.",
+      "diagnosis": "Read hook and hold together: strong opening attention with weak retention points to the body; strong clicks with weak conversion points to the ad-to-page handoff.",
+      "sampleLabel": "Illustrative brief based on the supplied strategy narrative; not an original internal document."
+    },
+    "Huel": {
+      "hypothesis": "Address taste and texture uncertainty early with creator-led proof, then make the nutritional and convenience tradeoff clear.",
+      "diagnosis": "Separate whether the creative earns attention from whether it resolves the objection. Carry winning language into the product page.",
+      "sampleLabel": "Illustrative brief based on the supplied strategy narrative; not an original internal document."
+    }
+  },
+  "media": [
+    {
+      "id": "huel-1132210892430932-02-1384dc",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 02",
+      "adId": "1132210892430932",
+      "creative": "02",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1132210892430932_adstart-2025-10-17_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1132210892430932_adstart-2025-10-17_creative-02_image.jpg?updatedAt=1792821588489",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 1132210892430932, variation 02"
+    },
+    {
+      "id": "huel-1284056293405497-01-a1968b",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 01",
+      "adId": "1284056293405497",
+      "creative": "01",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1284056293405497_adstart-2025-10-17_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1284056293405497_adstart-2025-10-17_creative-01_image.jpg?updatedAt=1792821587127",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 1284056293405497, variation 01"
+    },
+    {
+      "id": "huel-1742460339760134-02-ccbc2c",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 02",
+      "adId": "1742460339760134",
+      "creative": "02",
+      "adStartDate": "2025-12-29",
+      "fileName": "AdLibNote_Huel_1742460339760134_adstart-2025-12-29_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1742460339760134_adstart-2025-12-29_creative-02_image.jpg?updatedAt=1792821587577",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 1742460339760134, variation 02"
+    },
+    {
+      "id": "huel-1996530667762916-02-47ff95",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 02",
+      "adId": "1996530667762916",
+      "creative": "02",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1996530667762916_adstart-2025-10-17_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1996530667762916_adstart-2025-10-17_creative-02_image.jpg?updatedAt=1792821588478",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 1996530667762916, variation 02"
+    },
+    {
+      "id": "huel-667483356436520-02-16bb5c",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 02",
+      "adId": "667483356436520",
+      "creative": "02",
+      "adStartDate": "2025-10-24",
+      "fileName": "AdLibNote_Huel_667483356436520_adstart-2025-10-24_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_667483356436520_adstart-2025-10-24_creative-02_image.jpg?updatedAt=1792821588328",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 667483356436520, variation 02"
+    },
+    {
+      "id": "huel-808319805394297-01-66795d",
+      "brand": "Huel",
+      "type": "image",
+      "title": "Huel / Creative 01",
+      "adId": "808319805394297",
+      "creative": "01",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_808319805394297_adstart-2025-10-17_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_808319805394297_adstart-2025-10-17_creative-01_image.jpg?updatedAt=1792821587511",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Huel advertising creative 808319805394297, variation 01"
+    },
+    {
+      "id": "huel-1341751867394345-02-253f59",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 02",
+      "adId": "1341751867394345",
+      "creative": "02",
+      "adStartDate": "2025-10-01",
+      "fileName": "AdLibNote_Huel_1341751867394345_adstart-2025-10-01_creative-02_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1341751867394345_adstart-2025-10-01_creative-02_video.mp4?updatedAt=1792821588233&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1341751867394345, variation 02"
+    },
+    {
+      "id": "huel-1346608257125315-02-50bcdd",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 02",
+      "adId": "1346608257125315",
+      "creative": "02",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1346608257125315_adstart-2025-10-17_creative-02_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1346608257125315_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590973&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1346608257125315, variation 02"
+    },
+    {
+      "id": "huel-1361709025446020-02-849dc8",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 02",
+      "adId": "1361709025446020",
+      "creative": "02",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1361709025446020_adstart-2025-10-17_creative-02_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1361709025446020_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590338&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1361709025446020, variation 02"
+    },
+    {
+      "id": "huel-1413173100812585-01-e37e27",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "1413173100812585",
+      "creative": "01",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1413173100812585_adstart-2025-10-17_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1413173100812585_adstart-2025-10-17_creative-01_video.mp4?updatedAt=1792821592078&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1413173100812585, variation 01"
+    },
+    {
+      "id": "huel-1547541199781267-01-59a120",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "1547541199781267",
+      "creative": "01",
+      "adStartDate": "2025-11-14",
+      "fileName": "AdLibNote_Huel_1547541199781267_adstart-2025-11-14_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1547541199781267_adstart-2025-11-14_creative-01_video.mp4?updatedAt=1792821592215&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1547541199781267, variation 01"
+    },
+    {
+      "id": "huel-1725069021493486-02-6f577b",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 02",
+      "adId": "1725069021493486",
+      "creative": "02",
+      "adStartDate": "2025-10-17",
+      "fileName": "AdLibNote_Huel_1725069021493486_adstart-2025-10-17_creative-02_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1725069021493486_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590551&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1725069021493486, variation 02"
+    },
+    {
+      "id": "huel-1893486861290034-01-f28bf8",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "1893486861290034",
+      "creative": "01",
+      "adStartDate": "2025-11-06",
+      "fileName": "AdLibNote_Huel_1893486861290034_adstart-2025-11-06_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1893486861290034_adstart-2025-11-06_creative-01_video.mp4?updatedAt=1792821588530&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 1893486861290034, variation 01"
+    },
+    {
+      "id": "huel-673012465692499-01-ab1e65",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "673012465692499",
+      "creative": "01",
+      "adStartDate": "2025-11-13",
+      "fileName": "AdLibNote_Huel_673012465692499_adstart-2025-11-13_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_673012465692499_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821588392&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 673012465692499, variation 01"
+    },
+    {
+      "id": "huel-689808503812883-01-32e7db",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "689808503812883",
+      "creative": "01",
+      "adStartDate": "2025-11-13",
+      "fileName": "AdLibNote_Huel_689808503812883_adstart-2025-11-13_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_689808503812883_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821591808&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 689808503812883, variation 01"
+    },
+    {
+      "id": "huel-824299973386390-01-3aa159",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "824299973386390",
+      "creative": "01",
+      "adStartDate": "2025-10-01",
+      "fileName": "AdLibNote_Huel_824299973386390_adstart-2025-10-01_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_824299973386390_adstart-2025-10-01_creative-01_video.mp4?updatedAt=1792821587476&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 824299973386390, variation 01"
+    },
+    {
+      "id": "huel-880370194556589-01-c4caa4",
+      "brand": "Huel",
+      "type": "video",
+      "title": "Huel / Creative 01",
+      "adId": "880370194556589",
+      "creative": "01",
+      "adStartDate": "2025-11-13",
+      "fileName": "AdLibNote_Huel_880370194556589_adstart-2025-11-13_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_880370194556589_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821592306&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "Huel advertising creative 880370194556589, variation 01"
+    },
+    {
+      "id": "manscaped-1112473884379436-01-48a18f",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1112473884379436",
+      "creative": "01",
+      "adStartDate": "2025-10-20",
+      "fileName": "AdLibNote_MANSCAPED_1112473884379436_adstart-2025-10-20_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1112473884379436_adstart-2025-10-20_creative-01_image.jpg?updatedAt=1792821640953",
+      "width": 2048,
+      "height": 2048,
+      "alt": "MANSCAPED advertising creative 1112473884379436, variation 01"
+    },
+    {
+      "id": "manscaped-1143512624548551-02-6d59bb",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 02",
+      "adId": "1143512624548551",
+      "creative": "02",
+      "adStartDate": "2025-10-21",
+      "fileName": "AdLibNote_MANSCAPED_1143512624548551_adstart-2025-10-21_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1143512624548551_adstart-2025-10-21_creative-02_image.jpg?updatedAt=1792821640565",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 1143512624548551, variation 02"
+    },
+    {
+      "id": "manscaped-1197481878142271-01-5ba185",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1197481878142271",
+      "creative": "01",
+      "adStartDate": "2025-04-29",
+      "fileName": "AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image_C26FF1D7.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image_C26FF1D7.jpg?updatedAt=1792821638709",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01"
+    },
+    {
+      "id": "manscaped-1197481878142271-01-c4a986",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1197481878142271",
+      "creative": "01",
+      "adStartDate": "2025-04-29",
+      "fileName": "AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image.jpg?updatedAt=1792821638709",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01"
+    },
+    {
+      "id": "manscaped-1197481878142271-02-91bb65",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 02",
+      "adId": "1197481878142271",
+      "creative": "02",
+      "adStartDate": "2025-04-29",
+      "fileName": "AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-02_image_E37D3353.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-02_image_E37D3353.jpg?updatedAt=1792821638724",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 02"
+    },
+    {
+      "id": "manscaped-1852996862240863-02-f67228",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 02",
+      "adId": "1852996862240863",
+      "creative": "02",
+      "adStartDate": "2025-10-15",
+      "fileName": "AdLibNote_MANSCAPED_1852996862240863_adstart-2025-10-15_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1852996862240863_adstart-2025-10-15_creative-02_image.jpg?updatedAt=1792821640647",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 1852996862240863, variation 02"
+    },
+    {
+      "id": "manscaped-2164079987346897-01-d4d38d",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "2164079987346897",
+      "creative": "01",
+      "adStartDate": "2025-05-07",
+      "fileName": "AdLibNote_MANSCAPED_2164079987346897_adstart-2025-05-07_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_2164079987346897_adstart-2025-05-07_creative-01_image.jpg?updatedAt=1792821639034",
+      "width": 2000,
+      "height": 2000,
+      "alt": "MANSCAPED advertising creative 2164079987346897, variation 01"
+    },
+    {
+      "id": "manscaped-4155837377963957-01-ad66c1",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "4155837377963957",
+      "creative": "01",
+      "adStartDate": "2025-10-16",
+      "fileName": "AdLibNote_MANSCAPED_4155837377963957_adstart-2025-10-16_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_4155837377963957_adstart-2025-10-16_creative-01_image.jpg?updatedAt=1792821641035",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 4155837377963957, variation 01"
+    },
+    {
+      "id": "manscaped-667641213059018-02-42d833",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 02",
+      "adId": "667641213059018",
+      "creative": "02",
+      "adStartDate": "2025-10-15",
+      "fileName": "AdLibNote_MANSCAPED_667641213059018_adstart-2025-10-15_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_667641213059018_adstart-2025-10-15_creative-02_image.jpg?updatedAt=1792821640746",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 667641213059018, variation 02"
+    },
+    {
+      "id": "manscaped-724517006706020-01-ffc359",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "724517006706020",
+      "creative": "01",
+      "adStartDate": "2025-06-20",
+      "fileName": "AdLibNote_MANSCAPED_724517006706020_adstart-2025-06-20_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_724517006706020_adstart-2025-06-20_creative-01_image.jpg?updatedAt=1792821638825",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 724517006706020, variation 01"
+    },
+    {
+      "id": "manscaped-767690359601589-01-687205",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "767690359601589",
+      "creative": "01",
+      "adStartDate": "2025-10-21",
+      "fileName": "AdLibNote_MANSCAPED_767690359601589_adstart-2025-10-21_creative-01_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_767690359601589_adstart-2025-10-21_creative-01_image.jpg?updatedAt=1792821638920",
+      "width": 1200,
+      "height": 1200,
+      "alt": "MANSCAPED advertising creative 767690359601589, variation 01"
+    },
+    {
+      "id": "manscaped-804824512149404-02-662de6",
+      "brand": "MANSCAPED",
+      "type": "image",
+      "title": "MANSCAPED / Creative 02",
+      "adId": "804824512149404",
+      "creative": "02",
+      "adStartDate": "2025-10-21",
+      "fileName": "AdLibNote_MANSCAPED_804824512149404_adstart-2025-10-21_creative-02_image.jpg",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_804824512149404_adstart-2025-10-21_creative-02_image.jpg?updatedAt=1792821638699",
+      "width": 800,
+      "height": 800,
+      "alt": "MANSCAPED advertising creative 804824512149404, variation 02"
+    },
+    {
+      "id": "manscaped-1197012525589305-01-3cc2c2",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1197012525589305",
+      "creative": "01",
+      "adStartDate": "2025-10-22",
+      "fileName": "AdLibNote_MANSCAPED_1197012525589305_adstart-2025-10-22_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1197012525589305_adstart-2025-10-22_creative-01_video.mp4?updatedAt=1792821639288&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1197012525589305, variation 01"
+    },
+    {
+      "id": "manscaped-1332515451902331-01-e61b26",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1332515451902331",
+      "creative": "01",
+      "adStartDate": "2025-10-21",
+      "fileName": "AdLibNote_MANSCAPED_1332515451902331_adstart-2025-10-21_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1332515451902331_adstart-2025-10-21_creative-01_video.mp4?updatedAt=1792821638599&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1332515451902331, variation 01"
+    },
+    {
+      "id": "manscaped-1437556264111968-01-f0b046",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1437556264111968",
+      "creative": "01",
+      "adStartDate": "2025-07-11",
+      "fileName": "AdLibNote_MANSCAPED_1437556264111968_adstart-2025-07-11_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1437556264111968_adstart-2025-07-11_creative-01_video.mp4?updatedAt=1792821641158&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1437556264111968, variation 01"
+    },
+    {
+      "id": "manscaped-1591872188885630-01-ee8cd1",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1591872188885630",
+      "creative": "01",
+      "adStartDate": "2025-10-20",
+      "fileName": "AdLibNote_MANSCAPED_1591872188885630_adstart-2025-10-20_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1591872188885630_adstart-2025-10-20_creative-01_video.mp4?updatedAt=1792821639745&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1591872188885630, variation 01"
+    },
+    {
+      "id": "manscaped-1964732490984232-01-aedca6",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1964732490984232",
+      "creative": "01",
+      "adStartDate": "2025-10-23",
+      "fileName": "AdLibNote_MANSCAPED_1964732490984232_adstart-2025-10-23_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1964732490984232_adstart-2025-10-23_creative-01_video.mp4?updatedAt=1792821640515&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1964732490984232, variation 01"
+    },
+    {
+      "id": "manscaped-1997439614439990-01-4b5cae",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "1997439614439990",
+      "creative": "01",
+      "adStartDate": "2025-10-22",
+      "fileName": "AdLibNote_MANSCAPED_1997439614439990_adstart-2025-10-22_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1997439614439990_adstart-2025-10-22_creative-01_video.mp4?updatedAt=1792821640473&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 1997439614439990, variation 01"
+    },
+    {
+      "id": "manscaped-2602743790109961-01-e8d024",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "2602743790109961",
+      "creative": "01",
+      "adStartDate": "2025-10-15",
+      "fileName": "AdLibNote_MANSCAPED_2602743790109961_adstart-2025-10-15_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_2602743790109961_adstart-2025-10-15_creative-01_video.mp4?updatedAt=1792821640467&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 2602743790109961, variation 01"
+    },
+    {
+      "id": "manscaped-811242944973772-01-ba53b5",
+      "brand": "MANSCAPED",
+      "type": "video",
+      "title": "MANSCAPED / Creative 01",
+      "adId": "811242944973772",
+      "creative": "01",
+      "adStartDate": "2025-10-16",
+      "fileName": "AdLibNote_MANSCAPED_811242944973772_adstart-2025-10-16_creative-01_video.mp4",
+      "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_811242944973772_adstart-2025-10-16_creative-01_video.mp4?updatedAt=1792821640664&tr=orig-true",
+      "width": 0,
+      "height": 0,
+      "alt": "MANSCAPED advertising creative 811242944973772, variation 01"
+    }
+  ],
+  "parallax": {
+    "image": "/assets/creative-landscape.png",
+    "remoteUrl": "https://ik.imagekit.io/meehdi/creative-landscape.png?tr=w-1800,q-85,f-auto",
+    "title": [
+      "Make the complex",
+      "feel obvious."
+    ],
+    "description": "The strongest creative makes the next step feel natural.",
+    "generationTool": "Built-in image_gen",
+    "generatedAt": "2026-10-25",
+    "background": "https://ik.imagekit.io/meehdi/parallax-background.png",
+    "foreground": "https://ik.imagekit.io/meehdi/parallax-foreground.png",
+    "backgroundFallback": "/assets/parallax-background.png",
+    "foregroundFallback": "/assets/parallax-foreground.png"
+  },
+  "provenance": {
+    "confirmedBy": "User",
+    "confirmedAt": "2026-10-25",
+    "note": "User explicitly confirmed both company experience and supplied results in this chat. Percentage changes are recalculated from supplied endpoints. The Huel CAC chart is an explicitly labeled index, not a dollar estimate. No testimonials, original internal briefs, retention screenshots, resume file, booking URL, or extra employers were supplied. Media files were supplied by the user; per-asset authorship is not independently verified.",
+    "datesNote": "Ad-library start dates are asset metadata; they are not employment dates.",
+    "claimsSource": "User-provided conversation plus explicit factual confirmation."
+  },
+  "featuredMediaIds": [
+    "manscaped-1112473884379436-01-48a18f",
+    "huel-1341751867394345-02-253f59",
+    "huel-1996530667762916-02-47ff95",
+    "manscaped-1332515451902331-01-e61b26",
+    "huel-808319805394297-01-66795d",
+    "manscaped-1143512624548551-02-6d59bb"
+  ]
+}

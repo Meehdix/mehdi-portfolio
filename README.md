@@ -1,0 +1,46 @@
+# Mehdi Allem — Creative Strategist
+
+A complete React, TypeScript and Vite portfolio. Content lives in `src/data/portfolio.json`; it includes all 37 ad assets, the two portraits, brand metrics, process copy and contact details.
+
+## Run locally
+
+Use Node.js 20.19+ or 22.12+ and pnpm 11:
+
+```sh
+pnpm install
+pnpm dev
+```
+
+The development URL is `http://127.0.0.1:5173/`. Build with `pnpm build`; preview that build with `pnpm preview`.
+
+## Edit the site
+
+- `src/App.tsx`: sections, filtering, media viewer, hero reveal and GSAP timelines.
+- `src/styles.css`: navy palette, typography, glass controls and responsive layout.
+- `src/data/portfolio.json`: editable content database. No database service is required.
+- `src/components/ui/TypeRemixPreloader.tsx`: the supplied seven-treatment type remix, personalized for Mehdi. It plays on page entry, can be skipped and completes once.
+- `src/components/ui/SwipeRail.tsx`: phone card scrolling, indicators and next/previous controls.
+- `src/components/ui/KeycapOrb.tsx`: the supplied WebGL keycap component adapted for a transparent section.
+- `src/components/ui/RidgelineFooter.tsx`: the supplied procedural mountains, adapted to navy. Footer layout is preserved.
+- `public/assets/portrait-silhouette.svg`: masks a matching portrait layer so the hero arcs pass behind the person.
+- `public/assets/parallax-foreground.png`: a real RGBA foreground, separate from the distant landscape.
+
+The `@/components/ui` and `@/lib/utils` aliases and `components.json` follow the shadcn project structure. Tailwind CSS 4 is configured through Vite.
+
+## Media and claims
+
+Images retain their intrinsic aspect ratios. Videos use ImageKit original delivery (`tr=orig-true`) to avoid the account's exhausted video transformation allowance. They load metadata for previews and play in the native dialog; no transformed video poster is requested.
+
+Company relationships and results were explicitly confirmed by the portfolio owner. Relative percentage changes are recalculated from the supplied endpoints. Huel's $40k monthly-spend baseline is derived from the supplied sevenfold scale to $280k. Its CAC comparison is indexed, not a fabricated dollar amount. Brand-wide outcomes are separate from individual creative performance. Sample briefs are labeled illustrative.
+
+No testimonials, downloadable résumé or booking link are invented. The main contact action opens the supplied email address.
+
+## Motion
+
+The owner explicitly requested the full animated experience. The header pause control turns off site motion and persists that choice locally. It also calms the keycap and mountain canvases. A paused entry uses a short static introduction. Hover reveal has an explicit touch/keyboard toggle. Desktop parallax pins for 650px of scrolling; phones use an unpinned scene. All animation and observers clean up on unmount.
+
+## Hosting
+
+`.openai/hosting.json` identifies this private Sites project and its static `dist` output. It contains no credentials. A source archive can also be deployed to any static Vite-compatible host. Sites access remains owner-private until the owner changes sharing.
+
+See `ASSET-NOTES.md` for the generated layered art and `QA.md` for checks performed.
