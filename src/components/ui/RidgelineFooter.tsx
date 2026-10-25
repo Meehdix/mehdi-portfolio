@@ -225,7 +225,7 @@ export default function RidgelineCanvas({
       revealAt.current = -Infinity;
       return;
     }
-    const reduced = window.matchMedia(
+    const reduced = motionPaused ?? window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
     const io = new IntersectionObserver(

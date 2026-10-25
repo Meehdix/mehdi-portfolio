@@ -32,9 +32,7 @@ export function SwipeRail({
     if (el && child)
       el.scrollTo({
         left: child.offsetLeft - el.offsetLeft,
-        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "instant"
-          : "smooth",
+        behavior: "smooth",
       });
   };
   return (

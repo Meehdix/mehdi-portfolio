@@ -1,3 +1,7 @@
+## Final UI update — 25 October 2026
+
+Verified the vault starts with 19 videos and switches to 18 pictures with no videos rendered in picture mode. Removed hero reveal/global motion buttons. Motion is enabled and responsive orbit lines display. Mobile 390px preloader name uses one nowrap line (293px wide). TypeScript and production build pass. Earlier QA below records prior versions; pause/reveal buttons have since been removed.
+
 # Verification — 25 October 2026
 
 Passed TypeScript checking and a Vite production build after the final source changes. The build produced a 148 kB gzip main JavaScript bundle; the keycap and mountain canvases are separate lazy-loaded chunks.

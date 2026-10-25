@@ -211,14 +211,9 @@ export function rtpTwo(n: number) {
   return (n < 10 ? "0" : "") + n;
 }
 
-/** Break the word for two-line takes: at the first space, else in half. */
+/** Keep the complete name on one line in every treatment. */
 export function rtpSplit(word: string) {
-  const w = word.trim().replace(/\s+/g, " ");
-  const sp = w.indexOf(" ");
-  if (sp > 0) return [w.slice(0, sp), w.slice(sp + 1)];
-  if (w.length <= 4) return [w, ""];
-  const h = Math.floor(w.length / 2);
-  return [w.slice(0, h), w.slice(h)];
+  return [word.trim().replace(/\s+/g, " "), ""];
 }
 
 /** "PORTFOLIO" → "Portfolio", word by word. */
@@ -1226,7 +1221,7 @@ const chars = (s: string) => Array.from(s).map((c) => (c === " " ? " " : c));
 
 function TakeSticker({ c, t }: { c: Ctx; t: RemixTheme }) {
   const o = rtpFindO(c.l1);
-  const badgeAt = o >= 0 ? o : Math.min(1, c.l1.length - 1);
+  const badgeAt = o;
   let i = 0;
   const line = (s: string, first: boolean) => (
     <span className="rtp-line">

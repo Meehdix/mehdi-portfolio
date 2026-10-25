@@ -1992,7 +1992,8 @@ summary::-webkit-details-marker {
     right: 30px;
   }
   .hero-orbit {
-    display: none;
+    display: block;
+    opacity: .32;
   }
   .section-heading {
     gap: 35px;
@@ -3002,4 +3003,13 @@ html[data-motion="off"] .card-foil {
 }
 .brand-card:focus-within .paper-2 {
   transform: translate(10px, -48px) rotate(-3deg);
+}
+
+/* Keep the orbit behind the masked portrait at every screen width. */
+@media (max-width: 700px) {
+  .hero-orbit { inset: 0 0 auto 0; height: 620px; }
+  .hero-orbit i { right: -280px; top: 14%; }
+  .hero-orbit i:nth-child(2) { right: -350px; top: 4%; }
+  .hero-orbit i:nth-child(3) { right: -430px; top: -6%; }
+  .hero-orbit span { display: none; }
 }

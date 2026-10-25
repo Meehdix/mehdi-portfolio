@@ -37,7 +37,7 @@ No testimonials, downloadable résumé or booking link are invented. The main co
 
 ## Motion
 
-The owner explicitly requested the full animated experience. The header pause control turns off site motion and persists that choice locally. It also calms the keycap and mountain canvases. A paused entry uses a short static introduction. Hover reveal has an explicit touch/keyboard toggle. Desktop parallax pins for 650px of scrolling; phones use an unpinned scene. All animation and observers clean up on unmount.
+The full animated experience stays enabled. The hero reveals on hover without a separate toggle; rounded orbit lines remain behind the portrait on every screen size. All seven preloader treatments keep MEHDI on one line. The vault defaults to Videos and offers Pictures separately; modal navigation stays within the chosen format. Desktop parallax pins for 650px; phones use an unpinned scene. Animation and observers clean up on unmount.
 
 ## Hosting
 

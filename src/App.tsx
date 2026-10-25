@@ -35,23 +35,10 @@ function imageUrl(src: string, width = 800) {
   url.searchParams.set("tr", `w-${width},q-85,f-auto`);
   return url.toString();
 }
-// The owner requested enabled effects; the visitor can pause them persistently.
-let motionPaused = false;
-try {
-  motionPaused = localStorage.getItem("mehdi-motion") === "off";
-} catch {}
+// Keep the full animated experience enabled, as requested by the owner.
 function useReducedMotion() {
-  const [reduce, setReduce] = useState(() => motionPaused);
-  useEffect(() => {
-    const sync = (event: Event) =>
-      setReduce((event as CustomEvent<boolean>).detail);
-    window.addEventListener("portfolio-motion", sync);
-    return () => window.removeEventListener("portfolio-motion", sync);
-  }, []);
-  useEffect(() => {
-    document.documentElement.dataset.motion = reduce ? "off" : "on";
-  }, [reduce]);
-  return reduce;
+  useEffect(() => { document.documentElement.dataset.motion = "on"; }, []);
+  return false;
 }
 
 function useNearView() {
@@ -143,16 +130,6 @@ function Intro({ finish }: { finish: () => void }) {
   );
 }
 function Nav() {
-  const reduced = useReducedMotion();
-  const toggleMotion = () => {
-    motionPaused = !reduced;
-    try {
-      localStorage.setItem("mehdi-motion", reduced ? "on" : "off");
-    } catch {}
-    window.dispatchEvent(
-      new CustomEvent("portfolio-motion", { detail: motionPaused }),
-    );
-  };
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const esc = (e: KeyboardEvent) => {
@@ -193,15 +170,6 @@ function Nav() {
         Let’s talk <ArrowUpRight size={17} />
       </a>
       <button
-        className="glass motion-control"
-        onClick={toggleMotion}
-        aria-label={reduced ? "Enable motion effects" : "Pause motion effects"}
-        title={reduced ? "Enable motion" : "Pause motion"}
-        aria-pressed={!reduced}
-      >
-        {reduced ? <Play size={15} /> : <Pause size={15} />}
-      </button>
-      <button
         className="glass mobile-menu icon-button"
         aria-label={open ? "Close menu" : "Open menu"}
         aria-controls="primary-nav"
@@ -217,7 +185,6 @@ function Hero() {
   const hero = useRef<HTMLElement>(null),
     reveal = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
-  const [creative, setCreative] = useState(false);
   const frame = useRef(0);
   const pointer = useRef({ x: -500, y: 0, targetX: -500, targetY: 0 });
   const animatePointer = () => {
@@ -249,7 +216,7 @@ function Hero() {
   return (
     <section
       id="top"
-      className={`hero ${creative ? "creative-mode" : ""}`}
+      className="hero"
       ref={hero}
       onPointerMove={move}
       onPointerLeave={() => {
@@ -275,7 +242,7 @@ function Hero() {
       />
       <div
         ref={reveal}
-        className={`hero-image hero-reveal ${creative ? "reveal-all" : ""}`}
+        className="hero-image hero-reveal"
         style={{
           backgroundImage: `url(${imageUrl(data.hero.cybernetic, 1920)})`,
         }}
@@ -313,14 +280,6 @@ function Hero() {
           BASED IN ALGERIA <span>·</span> OPEN TO REMOTE / GLOBAL
         </div>
       </div>
-      <button
-        className={`reveal-toggle glass ${creative ? "active" : ""}`}
-        onClick={() => setCreative(!creative)}
-        aria-pressed={creative}
-      >
-        <ScanLine size={16} />
-        <span>{creative ? "Back to human" : "Reveal the creative side"}</span>
-      </button>
       <div className="hero-caption micro">
         MEHDI ALLEM
         <br />
@@ -802,7 +761,7 @@ function Vault({
     .filter(
       (x) =>
         (filter.brand === "All" || x.brand === filter.brand) &&
-        (filter.type === "all" || x.type === filter.type),
+        x.type === filter.type,
     )
     .sort((a, b) => {
       const ai = data.featuredMediaIds.indexOf(a.id),
@@ -841,9 +800,8 @@ function Vault({
         </div>
         <div className="type-filters" aria-label="Filter media type">
           {[
-            ["all", "Everything"],
-            ["image", "Pictures"],
             ["video", "Videos"],
+            ["image", "Pictures"],
           ].map(([v, label]) => (
             <button
               key={v}
@@ -855,7 +813,7 @@ function Vault({
           ))}
         </div>
         <span className="micro result-count">
-          {filtered.length.toString().padStart(2, "0")} CREATIVES
+          {filtered.length.toString().padStart(2, "0")} {filter.type === "video" ? "VIDEOS" : "PICTURES"}
         </span>
       </div>
       <SwipeRail
@@ -872,7 +830,7 @@ function Vault({
           className="glass glass-button load-more"
           onClick={() => setLimit(filtered.length)}
         >
-          Explore all {filtered.length} creatives <Plus size={18} />
+          Explore all {filtered.length} {filter.type === "video" ? "videos" : "pictures"} <Plus size={18} />
         </button>
       )}
     </section>
@@ -1407,10 +1365,10 @@ export default function App() {
       observer.disconnect();
     };
   }, [intro]);
-  const [filter, setFilter] = useState({ brand: "All", type: "all" });
+  const [filter, setFilter] = useState({ brand: "All", type: "video" });
   const [active, setActive] = useState<Media | null>(null);
   const open = (item: Media) => setActive(item);
-  const browse = (brand: string, type = "all") => {
+  const browse = (brand: string, type = "video") => {
     setFilter({ brand, type });
     document.getElementById("vault")?.scrollIntoView({
       behavior: reduce ? "instant" : "smooth",
@@ -1422,9 +1380,9 @@ export default function App() {
     const list = data.media.filter(
       (x) =>
         (filter.brand === "All" || x.brand === filter.brand) &&
-        (filter.type === "all" || x.type === filter.type),
+        x.type === filter.type,
     );
-    const base = list.some((x) => x.id === active.id) ? list : data.media;
+    const base = list.some((x) => x.id === active.id) ? list : data.media.filter((x) => x.type === active.type);
     const i = base.findIndex((x) => x.id === active.id);
     setActive(base[(i + direction + base.length) % base.length]);
   };
