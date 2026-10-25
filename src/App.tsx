@@ -846,13 +846,11 @@ function CreativeModal({
   navigate: (direction: number) => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [tab, setTab] = useState("thinking");
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (item) {
       dialog.current?.showModal();
       setFailed(false);
-      setTab("thinking");
       document.body.style.overflow = "hidden";
     } else {
       dialog.current?.close();
@@ -862,10 +860,6 @@ function CreativeModal({
       document.body.style.overflow = "";
     };
   }, [item]);
-  const brand = item ? data.brands.find((b) => b.id === item.brand)! : null;
-  const notes = item
-    ? data.caseStudyNotes[item.brand as keyof typeof data.caseStudyNotes]
-    : null;
   return (
     <dialog
       ref={dialog}
@@ -879,7 +873,7 @@ function CreativeModal({
         if (e.target === e.currentTarget) close();
       }}
     >
-      {item && brand && notes && (
+      {item && (
         <div className="dialog-inner">
           <header>
             <div>
@@ -927,62 +921,17 @@ function CreativeModal({
               )}
             </div>
             <aside className="dialog-notes">
-              <div
-                className="segmented"
-                role="group"
-                aria-label="Creative context"
-              >
-                <button
-                  aria-pressed={tab === "thinking"}
-                  onClick={() => setTab("thinking")}
-                >
-                  The thinking
-                </button>
-                <button
-                  aria-pressed={tab === "brief"}
-                  onClick={() => setTab("brief")}
-                >
-                  Sample brief
-                </button>
+              <div className="notes-copy">
+                <p className="eyebrow">CREATIVE STRATEGY</p>
+                <h3>{item.strategy.title}</h3>
+                <p className="eyebrow">THE HOOK</p>
+                <p>{item.strategy.hook}</p>
+                <div className="note-rule" />
+                <p className="eyebrow">HOW IT WORKS</p>
+                <p>{item.strategy.execution}</p>
+                <p className="eyebrow">THE CLOSE</p>
+                <p>{item.strategy.cta}</p>
               </div>
-              {tab === "thinking" ? (
-                <div className="notes-copy">
-                  <p className="eyebrow">BRAND STRATEGY</p>
-                  <h3>{brand.headline}</h3>
-                  <p>{brand.summary}</p>
-                  <div className="note-rule" />
-                  <p className="eyebrow">WHAT I LOOK FOR</p>
-                  <p>{notes.diagnosis}</p>
-                  <p className="context-note">
-                    The results shown on this site describe the wider brand
-                    work, rather than the performance of this individual asset.
-                  </p>
-                </div>
-              ) : (
-                <div className="notes-copy">
-                  <p className="eyebrow">A TESTABLE HYPOTHESIS</p>
-                  <h3>Start with a clear question.</h3>
-                  <p>{notes.hypothesis}</p>
-                  <dl>
-                    <dt>Audience friction</dt>
-                    <dd>
-                      {brand.id === "Huel"
-                        ? "Taste, texture, and the tradeoff of a new food habit."
-                        : "Attention fatigue and a disconnected ad-to-page journey."}
-                    </dd>
-                    <dt>Test variable</dt>
-                    <dd>
-                      Opening hook or core message, with the rest of the
-                      creative held consistent.
-                    </dd>
-                    <dt>Readout</dt>
-                    <dd>
-                      Hook → hold → click → conversion, interpreted together.
-                    </dd>
-                  </dl>
-                  <p className="context-note">{notes.sampleLabel}</p>
-                </div>
-              )}
               <a className="glass glass-button" href={mail}>
                 Discuss this work <ArrowUpRight size={17} />
               </a>
@@ -992,7 +941,6 @@ function CreativeModal({
             <button className="small-text-button" onClick={() => navigate(-1)}>
               <ArrowLeft size={16} /> Previous
             </button>
-            <span className="micro">AD START: {item.adStartDate}</span>
             <button className="small-text-button" onClick={() => navigate(1)}>
               Next <ArrowRight size={16} />
             </button>

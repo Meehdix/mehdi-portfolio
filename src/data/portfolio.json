@@ -239,18 +239,6 @@
       ]
     }
   ],
-  "caseStudyNotes": {
-    "MANSCAPED": {
-      "hypothesis": "A clearer motion-first hook, supported by faster proof-led pacing and a matching landing-page promise, will improve attention and conversion.",
-      "diagnosis": "Read hook and hold together: strong opening attention with weak retention points to the body; strong clicks with weak conversion points to the ad-to-page handoff.",
-      "sampleLabel": "Illustrative brief based on the supplied strategy narrative; not an original internal document."
-    },
-    "Huel": {
-      "hypothesis": "Address taste and texture uncertainty early with creator-led proof, then make the nutritional and convenience tradeoff clear.",
-      "diagnosis": "Separate whether the creative earns attention from whether it resolves the objection. Carry winning language into the product page.",
-      "sampleLabel": "Illustrative brief based on the supplied strategy narrative; not an original internal document."
-    }
-  },
   "media": [
     {
       "id": "huel-1132210892430932-02-1384dc",
@@ -264,7 +252,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1132210892430932_adstart-2025-10-17_creative-02_image.jpg?updatedAt=1792821588489",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 1132210892430932, variation 02"
+      "alt": "Huel advertising creative 1132210892430932, variation 02",
+      "strategy": {
+        "title": "More than a protein shake",
+        "hook": "The oversized 40g protein headline catches a familiar nutrition need, then the line beneath challenges the shake category.",
+        "execution": "The vanilla drink makes the product appetizing while the vitamin-and-mineral claim broadens the proposition to a meal. A free T-shirt and shaker give a first-time buyer a concrete extra reason to try it.",
+        "cta": "“Get yours now” connects that new-customer bonus to an immediate order."
+      }
     },
     {
       "id": "huel-1284056293405497-01-a1968b",
@@ -278,7 +272,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1284056293405497_adstart-2025-10-17_creative-01_image.jpg?updatedAt=1792821587127",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 1284056293405497, variation 01"
+      "alt": "Huel advertising creative 1284056293405497, variation 01",
+      "strategy": {
+        "title": "Sell the banana taste first",
+        "hook": "“Smooth, creamy, and oh-so-banana” leads with the experience of drinking it.",
+        "execution": "Three handheld drinks reinforce flavor and texture before the smaller protein, calorie and vitamin figures answer practical questions. The subscription price supplies a cost-per-meal anchor without making the image feel like a nutrition chart.",
+        "cta": "The close is a price-led product invitation; there is no separate purchase button in the artwork."
+      }
     },
     {
       "id": "huel-1742460339760134-02-ccbc2c",
@@ -292,7 +292,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1742460339760134_adstart-2025-12-29_creative-02_image.jpg?updatedAt=1792821587577",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 1742460339760134, variation 02"
+      "alt": "Huel advertising creative 1742460339760134, variation 02",
+      "strategy": {
+        "title": "Make protein a breakfast habit",
+        "hook": "“Before 9am” turns a broad protein goal into a specific moment in the day.",
+        "execution": "Three flavors make the routine feel flexible. The 40g protein message dominates, with per-meal pricing and nutrition claims below it. The strategic move is to position Huel as an easy morning default, rather than another task to fit in.",
+        "cta": "The subscription price gives the viewer a practical basis for considering the habit."
+      }
     },
     {
       "id": "huel-1996530667762916-02-47ff95",
@@ -306,7 +312,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_1996530667762916_adstart-2025-10-17_creative-02_image.jpg?updatedAt=1792821588478",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 1996530667762916, variation 02"
+      "alt": "Huel advertising creative 1996530667762916, variation 02",
+      "strategy": {
+        "title": "Reframe the chocolate shake",
+        "hook": "The ad pairs a large 40g protein claim with the interruption: this is not a protein shake.",
+        "execution": "A single chocolate drink against black keeps the composition focused and premium. Supporting vitamin and health-benefit claims explain why the product is being presented as something broader than a gym drink.",
+        "cta": "This execution builds product understanding without a discount or explicit button."
+      }
     },
     {
       "id": "huel-667483356436520-02-16bb5c",
@@ -320,7 +332,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_667483356436520_adstart-2025-10-24_creative-02_image.jpg?updatedAt=1792821588328",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 667483356436520, variation 02"
+      "alt": "Huel advertising creative 667483356436520, variation 02",
+      "strategy": {
+        "title": "Give calorie counters a clear number",
+        "hook": "“A breakthrough for calorie counting” calls out the audience’s existing behavior directly.",
+        "execution": "The handheld bottle signals portability. The 190-calorie figure sits alongside protein and vitamin claims, framing the choice around what fits into one serving. It answers a planning question instead of promising a body transformation.",
+        "cta": "The product and serving figures carry the pitch; there is no explicit offer in this image."
+      }
     },
     {
       "id": "huel-808319805394297-01-66795d",
@@ -334,7 +352,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Picture%20Ads/AdLibNote_Huel_808319805394297_adstart-2025-10-17_creative-01_image.jpg?updatedAt=1792821587511",
       "width": 1080,
       "height": 1080,
-      "alt": "Huel advertising creative 808319805394297, variation 01"
+      "alt": "Huel advertising creative 808319805394297, variation 01",
+      "strategy": {
+        "title": "Replace the familiar lunch default",
+        "hook": "The “Old me / New me” comparison makes the message readable before any detailed explanation.",
+        "execution": "Burger, fries and a drink establish the familiar fast-food option. A steaming Huel noodle cup supplies the alternative. The visual sells a savory meal swap through contrast, without relying on macros, preparation instructions or a price calculation.",
+        "cta": "The Huel logo ties the new habit to the brand; the artwork contains no separate CTA."
+      }
     },
     {
       "id": "huel-1341751867394345-02-253f59",
@@ -348,7 +372,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1341751867394345_adstart-2025-10-01_creative-02_video.mp4?updatedAt=1792821588233&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1341751867394345, variation 02"
+      "alt": "Huel advertising creative 1341751867394345, variation 02",
+      "strategy": {
+        "title": "Launch a meal that is already bottled",
+        "hook": "A fast product reveal introduces Black Edition ready-to-drink in chocolate and vanilla.",
+        "execution": "The motion moves through 35g protein, the health-benefit claim and zero artificial sweeteners, one message at a time. Chocolate texture adds appetite appeal while the repeated bottle shots make the format unmistakable.",
+        "cta": "“Elite nutrition, bottled” closes on the product proposition rather than a promotional offer."
+      }
     },
     {
       "id": "huel-1346608257125315-02-50bcdd",
@@ -362,7 +392,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1346608257125315_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590973&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1346608257125315, variation 02"
+      "alt": "Huel advertising creative 1346608257125315, variation 02",
+      "strategy": {
+        "title": "Make the five-minute meal believable",
+        "hook": "The creator opens the cups, prepares the noodles and tastes the result on camera.",
+        "execution": "The sequence addresses two objections together: effort and taste. The five-minute preparation message handles convenience, while the close-up of the spicy noodles and the creator’s reaction make the meal feel tangible. The after-work recommendation gives that convenience a recognizable use case.",
+        "cta": "The end card asks viewers to shop, with a free T-shirt incentive for new customers."
+      }
     },
     {
       "id": "huel-1361709025446020-02-849dc8",
@@ -376,7 +412,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1361709025446020_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590338&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1361709025446020, variation 02"
+      "alt": "Huel advertising creative 1361709025446020, variation 02",
+      "strategy": {
+        "title": "Keep the pasta, change the routine",
+        "hook": "The voiceover starts with a familiar tension: enjoying pasta while wanting a lunch that fits better into the day.",
+        "execution": "Kitchen POV footage follows the pack through preparation to a forkful of pasta. Protein, fiber and nutrient claims support a small-switch story, not a demand to give up comfort food. This execution also appears in another Huel entry in the vault.",
+        "cta": "The recommendation is to try a practical meal swap, with the finished pasta doing the final persuasive work."
+      }
     },
     {
       "id": "huel-1413173100812585-01-e37e27",
@@ -390,7 +432,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1413173100812585_adstart-2025-10-17_creative-01_video.mp4?updatedAt=1792821592078&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1413173100812585, variation 01"
+      "alt": "Huel advertising creative 1413173100812585, variation 01",
+      "strategy": {
+        "title": "Trade the lunch queue for five minutes",
+        "hook": "Overpriced office lunches and time spent queuing establish the problem before the product explanation.",
+        "execution": "Unboxing, hot-water preparation and a taste reaction show the alternative in use. The protein and vitamin claims add substance to the convenience pitch, while the creator’s recommendation keeps it conversational.",
+        "cta": "The shop-now end card adds a free T-shirt and pot for new customers."
+      }
     },
     {
       "id": "huel-1547541199781267-01-59a120",
@@ -404,7 +452,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1547541199781267_adstart-2025-11-14_creative-01_video.mp4?updatedAt=1792821592215&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1547541199781267, variation 01"
+      "alt": "Huel advertising creative 1547541199781267, variation 01",
+      "strategy": {
+        "title": "Use a 60-day review to answer doubt",
+        "hook": "The creator frames the video as an honest account of drinking Huel for 60 days.",
+        "execution": "Taste, flavor choice and simple preparation are handled in sequence. Website footage makes the range visible, while the statement that she reordered gives the narrative a repeat-use signal. The two-scoop demonstration translates the recommendation into a routine viewers can picture.",
+        "cta": "A direct invitation to follow the link and try Huel follows the review."
+      }
     },
     {
       "id": "huel-1725069021493486-02-6f577b",
@@ -418,7 +472,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1725069021493486_adstart-2025-10-17_creative-02_video.mp4?updatedAt=1792821590551&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1725069021493486, variation 02"
+      "alt": "Huel advertising creative 1725069021493486, variation 02",
+      "strategy": {
+        "title": "Upgrade the desk lunch",
+        "hook": "The opening contrasts Huel with the familiar “sad desk salad.”",
+        "execution": "POV preparation and packing footage put the product inside an ordinary workday. The five-minute hot-water process is the main demonstration; protein, fiber and calorie claims support the case for a more satisfying lunch choice.",
+        "cta": "The closing invitation is to try the lunch routine today."
+      }
     },
     {
       "id": "huel-1893486861290034-01-f28bf8",
@@ -432,7 +492,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_1893486861290034_adstart-2025-11-06_creative-01_video.mp4?updatedAt=1792821588530&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 1893486861290034, variation 01"
+      "alt": "Huel advertising creative 1893486861290034, variation 01",
+      "strategy": {
+        "title": "Meet the chaotic morning where it is",
+        "hook": "Kids, emails and an unfinished morning checklist establish the creator’s immediate problem.",
+        "execution": "A continuous kitchen presentation makes the preparation feel quick and ordinary. The 40g protein and 400-calorie claims explain what the drink provides, while the ten-second preparation claim connects directly to the lack of time introduced at the start.",
+        "cta": "The takeaway is a low-effort morning meal; the scenario carries the recommendation."
+      }
     },
     {
       "id": "huel-673012465692499-01-ab1e65",
@@ -446,7 +512,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_673012465692499_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821588392&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 673012465692499, variation 01"
+      "alt": "Huel advertising creative 673012465692499, variation 01",
+      "strategy": {
+        "title": "Make comfort food fit the day",
+        "hook": "A pasta habit opens the story, followed by the wish to enjoy food while eating more deliberately.",
+        "execution": "The same kitchen preparation and pasta close-ups seen in the other pasta-routine entry appear here. The strategic mechanism is shared: retain the comfort-food experience, then support the switch with the ad’s protein, fiber and nutrient claims.",
+        "cta": "The finished meal reinforces a manageable routine change. This is a shared execution, not evidence of a separate test strategy."
+      }
     },
     {
       "id": "huel-689808503812883-01-32e7db",
@@ -460,7 +532,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_689808503812883_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821591808&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 689808503812883, variation 01"
+      "alt": "Huel advertising creative 689808503812883, variation 01",
+      "strategy": {
+        "title": "Turn the order into visible value",
+        "hook": "“Packing 1,360g protein” makes a warehouse packing sequence feel like a substantial order reveal.",
+        "execution": "Bags, shaker and T-shirt are picked and boxed on camera. Showing the contents makes the purchase concrete, while the per-meal protein and calorie claims connect the bulk order to daily use. The fulfillment setting provides a practical behind-the-scenes perspective.",
+        "cta": "First-subscription extras give a new customer an additional reason to order."
+      }
     },
     {
       "id": "huel-824299973386390-01-3aa159",
@@ -474,7 +552,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_824299973386390_adstart-2025-10-01_creative-01_video.mp4?updatedAt=1792821587476&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 824299973386390, variation 01"
+      "alt": "Huel advertising creative 824299973386390, variation 01",
+      "strategy": {
+        "title": "Make bottled nutrition look indulgent",
+        "hook": "Chocolate and peanut-butter flavor lead the short pour-and-product sequence.",
+        "execution": "The visual texture does the appetite work, while the 35g protein, vitamin and calorie claims preserve the meal positioning. The compact edit makes the flavor message understandable without a spoken explanation.",
+        "cta": "“Grab before it’s gone” adds urgency to the flavor-led pitch."
+      }
     },
     {
       "id": "huel-880370194556589-01-c4caa4",
@@ -488,7 +572,13 @@
       "url": "https://ik.imagekit.io/meehdi/Huel/Video%20Ads/AdLibNote_Huel_880370194556589_adstart-2025-11-13_creative-01_video.mp4?updatedAt=1792821592306&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "Huel advertising creative 880370194556589, variation 01"
+      "alt": "Huel advertising creative 880370194556589, variation 01",
+      "strategy": {
+        "title": "Move from shelf recognition to discovery",
+        "hook": "The creator’s starting assumption is that Huel is just a shake seen in a shop.",
+        "execution": "Website browsing opens up the wider range before the story settles on Black Edition. Unboxing, preparation and a taste reaction turn online discovery into a specific product experience. The free T-shirt also makes the first order’s contents visible.",
+        "cta": "The creator directs viewers to explore the range online, particularly Black Edition."
+      }
     },
     {
       "id": "manscaped-1112473884379436-01-48a18f",
@@ -502,7 +592,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1112473884379436_adstart-2025-10-20_creative-01_image.jpg?updatedAt=1792821640953",
       "width": 2048,
       "height": 2048,
-      "alt": "MANSCAPED advertising creative 1112473884379436, variation 01"
+      "alt": "MANSCAPED advertising creative 1112473884379436, variation 01",
+      "strategy": {
+        "title": "Own the zero-bad-hair-day joke",
+        "hook": "A large outdoor headline turns the absence of hair into a positive grooming statement.",
+        "execution": "The Dome Shaver Pro appears beside a concise best-selling-product claim. Minimal copy and strong contrast suit a billboard read at a distance: identify the head-shaving product, land the joke and remember the brand.",
+        "cta": "The website address supplies the response route without complicating the visual."
+      }
     },
     {
       "id": "manscaped-1143512624548551-02-6d59bb",
@@ -516,7 +612,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1143512624548551_adstart-2025-10-21_creative-02_image.jpg?updatedAt=1792821640565",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 1143512624548551, variation 02"
+      "alt": "MANSCAPED advertising creative 1143512624548551, variation 02",
+      "strategy": {
+        "title": "Make the whole routine feel covered",
+        "hook": "“Mancare your everywhere” frames grooming as a set of needs one kit can cover.",
+        "execution": "The Performance Package product family is shown together, with a new ear, nose and eyebrow trimmer called out separately. The composition sells breadth and completeness, while the new-product badge gives an existing customer something specific to notice.",
+        "cta": "The kit itself is the offer; no numerical discount is stated."
+      }
     },
     {
       "id": "manscaped-1197481878142271-01-5ba185",
@@ -530,7 +632,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image_C26FF1D7.jpg?updatedAt=1792821638709",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01"
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01",
+      "strategy": {
+        "title": "Let the shaver look premium",
+        "hook": "The Chairman Pro, its packaging and a detached head are the entire focal point.",
+        "execution": "Cream and gold lighting give the black hardware a considered product-photography treatment. The removable component provides a hint of functionality without a dense specification list. This is a product-desire execution built around recognition and finish.",
+        "cta": "There is no explicit promotional CTA; the named packaging anchors the product."
+      }
     },
     {
       "id": "manscaped-1197481878142271-01-c4a986",
@@ -544,7 +652,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-01_image.jpg?updatedAt=1792821638709",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01"
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 01",
+      "strategy": {
+        "title": "Give the shave gel a clear role",
+        "hook": "One tube of Power Shave Gel occupies the frame, with its head-and-face use stated on the pack.",
+        "execution": "The restrained gold-and-cream setting gives a routine accessory the same premium treatment as the hardware. Legible packaging handles the explanation, making the image useful for product recognition without adding unsupported formula or comfort claims.",
+        "cta": "The execution introduces the product rather than presenting a discount or a bundle."
+      }
     },
     {
       "id": "manscaped-1197481878142271-02-91bb65",
@@ -558,7 +672,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1197481878142271_adstart-2025-04-29_creative-02_image_E37D3353.jpg?updatedAt=1792821638724",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 1197481878142271, variation 02"
+      "alt": "MANSCAPED advertising creative 1197481878142271, variation 02",
+      "strategy": {
+        "title": "Show a tool for each grooming job",
+        "hook": "A flat lay brings several black grooming tools and an additional head into one view.",
+        "execution": "The shared lighting and color treatment make the assortment feel coherent. Different silhouettes communicate range and specialization visually, without asking the viewer to read a feature list. The image does not label a named bundle, so its clearest role is range presentation.",
+        "cta": "The products carry the message; there is no written offer or CTA."
+      }
     },
     {
       "id": "manscaped-1852996862240863-02-f67228",
@@ -572,7 +692,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_1852996862240863_adstart-2025-10-15_creative-02_image.jpg?updatedAt=1792821640647",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 1852996862240863, variation 02"
+      "alt": "MANSCAPED advertising creative 1852996862240863, variation 02",
+      "strategy": {
+        "title": "Make the gold edition feel scarce",
+        "hook": "Gold bars and a gold trimmer turn the special edition into a treasure-like object.",
+        "execution": "The colorway is the central attraction, while “limited quantities available” adds a reason to act sooner. This is a desirability-and-availability angle, rather than a claim that the finish changes shaving performance.",
+        "cta": "The scarcity message supplies the urgency for the Forged Gold edition."
+      }
     },
     {
       "id": "manscaped-2164079987346897-01-d4d38d",
@@ -586,7 +712,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_2164079987346897_adstart-2025-05-07_creative-01_image.jpg?updatedAt=1792821639034",
       "width": 2000,
       "height": 2000,
-      "alt": "MANSCAPED advertising creative 2164079987346897, variation 01"
+      "alt": "MANSCAPED advertising creative 2164079987346897, variation 01",
+      "strategy": {
+        "title": "Put the bundle value in one glance",
+        "hook": "“Bundle & save” gives the viewer the commercial proposition immediately.",
+        "execution": "Two devices and their components sit together against a consistent cream-and-gold background. The paired presentation makes buying multiple tools feel like one considered purchase. No specific saving is shown, so the message stays at the level of a bundle advantage.",
+        "cta": "The headline invites the viewer to consider the combined purchase."
+      }
     },
     {
       "id": "manscaped-4155837377963957-01-ad66c1",
@@ -600,7 +732,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_4155837377963957_adstart-2025-10-16_creative-01_image.jpg?updatedAt=1792821641035",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 4155837377963957, variation 01"
+      "alt": "MANSCAPED advertising creative 4155837377963957, variation 01",
+      "strategy": {
+        "title": "Show less clutter, not just more settings",
+        "hook": "A clean single-tool arrangement is contrasted with a messy pile of guards.",
+        "execution": "The Beard Hedger’s adjustable comb makes the visual comparison meaningful. The 20-length-setting and zoom-wheel messages explain how one device reduces attachment swapping, while the waterproof claim addresses cleanup. The benefit is demonstrated through the organization of the image itself.",
+        "cta": "The clean-versus-mess comparison makes the case for switching tools."
+      }
     },
     {
       "id": "manscaped-667641213059018-02-42d833",
@@ -614,7 +752,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_667641213059018_adstart-2025-10-15_creative-02_image.jpg?updatedAt=1792821640746",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 667641213059018, variation 02"
+      "alt": "MANSCAPED advertising creative 667641213059018, variation 02",
+      "strategy": {
+        "title": "Give the special edition a hero moment",
+        "hook": "An upright Forged Gold Lawn Mower 5.0 Ultra is presented on a gold stage.",
+        "execution": "The close product treatment emphasizes finish, silhouette and the special-edition name. Unlike the gold-bars scarcity image, this execution relies on visual desirability rather than a limited-quantity message.",
+        "cta": "The product reveal is the invitation; no discount or explicit urgency is added."
+      }
     },
     {
       "id": "manscaped-724517006706020-01-ffc359",
@@ -628,7 +772,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_724517006706020_adstart-2025-06-20_creative-01_image.jpg?updatedAt=1792821638825",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 724517006706020, variation 01"
+      "alt": "MANSCAPED advertising creative 724517006706020, variation 01",
+      "strategy": {
+        "title": "Answer what arrives in the box",
+        "hook": "“What’s in the box?” directly addresses a purchase-detail question.",
+        "execution": "The white trimmer, interchangeable heads, combs, charging items and case are laid out and labeled. This turns an abstract product offer into a visible set of components, helping the viewer understand the package without relying on a lifestyle scene.",
+        "cta": "The inventory supports purchase consideration through clarity, not a promotional price."
+      }
     },
     {
       "id": "manscaped-767690359601589-01-687205",
@@ -642,7 +792,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_767690359601589_adstart-2025-10-21_creative-01_image.jpg?updatedAt=1792821638920",
       "width": 1200,
       "height": 1200,
-      "alt": "MANSCAPED advertising creative 767690359601589, variation 01"
+      "alt": "MANSCAPED advertising creative 767690359601589, variation 01",
+      "strategy": {
+        "title": "Make face grooming worth noticing",
+        "hook": "“Send face pics instead” uses playful self-presentation to interrupt the scroll.",
+        "execution": "The Weed Whacker 3.0 Pro and its additional head then ground the joke in a clear function: nose, ear and eyebrow grooming. The bold turquoise field keeps both the product and the short headline easy to read.",
+        "cta": "The humor introduces the need; the product descriptor supplies the practical answer."
+      }
     },
     {
       "id": "manscaped-804824512149404-02-662de6",
@@ -656,7 +812,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Picture%20Ads/AdLibNote_MANSCAPED_804824512149404_adstart-2025-10-21_creative-02_image.jpg?updatedAt=1792821638699",
       "width": 800,
       "height": 800,
-      "alt": "MANSCAPED advertising creative 804824512149404, variation 02"
+      "alt": "MANSCAPED advertising creative 804824512149404, variation 02",
+      "strategy": {
+        "title": "Answer the pulling-and-visibility objection",
+        "hook": "The Weed Whacker is shown with its light visibly illuminated.",
+        "execution": "Copy connects precision grooming across nose, ears and eyebrows with reduced pulling and tugging. The LED is not just listed: it is emphasized in the product shot. Together these elements address apprehension about control and discomfort, without promising pain-free use.",
+        "cta": "The feature-led presentation gives a cautious buyer reasons to consider the tool."
+      }
     },
     {
       "id": "manscaped-1197012525589305-01-3cc2c2",
@@ -670,7 +832,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1197012525589305_adstart-2025-10-22_creative-01_video.mp4?updatedAt=1792821639288&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1197012525589305, variation 01"
+      "alt": "MANSCAPED advertising creative 1197012525589305, variation 01",
+      "strategy": {
+        "title": "Give face shaving its own specialist",
+        "hook": "A partner-led complaint about old razors introduces the Chairman Pro.",
+        "execution": "The script distinguishes face shaving from the brand’s groin and travel tools. Head changes, jawline movement and handling footage make the explanation concrete. The strategic role is both problem-solving and range clarification: identify which MANSCAPED device is for this job.",
+        "cta": "The website end card pairs the shopping invitation with free shipping."
+      }
     },
     {
       "id": "manscaped-1332515451902331-01-e61b26",
@@ -684,7 +852,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1332515451902331_adstart-2025-10-21_creative-01_video.mp4?updatedAt=1792821638599&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1332515451902331, variation 01"
+      "alt": "MANSCAPED advertising creative 1332515451902331, variation 01",
+      "strategy": {
+        "title": "Turn stray-hair humor into a simple demo",
+        "hook": "Exaggerated eyebrow footage opens a quick “three reasons” product pitch.",
+        "execution": "A product layout and demonstrations of the interchangeable heads move rapidly from joke to utility. The ear, nose and eyebrow use cases make the multi-zone proposition visible. The short edit concentrates on head swapping rather than developing three separate detailed arguments.",
+        "cta": "The close names the Weed Whacker 3.0 Pro and directs viewers to MANSCAPED."
+      }
     },
     {
       "id": "manscaped-1437556264111968-01-f0b046",
@@ -698,7 +872,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1437556264111968_adstart-2025-07-11_creative-01_video.mp4?updatedAt=1792821641158&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1437556264111968, variation 01"
+      "alt": "MANSCAPED advertising creative 1437556264111968, variation 01",
+      "strategy": {
+        "title": "Show the details a cautious trimmer buyer needs",
+        "hook": "The opening challenges the viewer’s existing intimate-grooming routine.",
+        "execution": "Close-ups of trimming, the blade, head changes, rinsing and the case address practical questions one by one. LED and comb demonstrations add control and length-choice cues. The safety language is qualified in the ad: SkinSafe does not guarantee cut protection.",
+        "cta": "“Tap the link” follows a demonstration-led case for replacing the old tool."
+      }
     },
     {
       "id": "manscaped-1591872188885630-01-ee8cd1",
@@ -712,7 +892,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1591872188885630_adstart-2025-10-20_creative-01_video.mp4?updatedAt=1792821639745&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1591872188885630, variation 01"
+      "alt": "MANSCAPED advertising creative 1591872188885630, variation 01",
+      "strategy": {
+        "title": "Use an identity hook, then show the hardware",
+        "hook": "A call to change the story around gamers opens the Lawn Mower 5.0 Ultra pitch.",
+        "execution": "The creator-led opening expands into a montage of blades, foil head, lighting, charging and waterproof use. A gift-reaction sequence adds another purchase context. The long feature run gives the initial identity-based hook a concrete product explanation.",
+        "cta": "The final product shots lead to MANSCAPED.com and a direct invitation to buy."
+      }
     },
     {
       "id": "manscaped-1964732490984232-01-aedca6",
@@ -726,7 +912,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1964732490984232_adstart-2025-10-23_creative-01_video.mp4?updatedAt=1792821640515&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1964732490984232, variation 01"
+      "alt": "MANSCAPED advertising creative 1964732490984232, variation 01",
+      "strategy": {
+        "title": "Sell the gift through the partner’s perspective",
+        "hook": "The narrator jokes about wanting to swipe left on her own boyfriend’s body hair.",
+        "execution": "Trimming footage, product handling and a view of the combs and case support the recommendation. The gift is framed as something both partners appreciate, while the feature sequence explains why this particular tool fits that story.",
+        "cta": "The close points viewers to Target or Walmart, making this a retail-purchase pitch."
+      }
     },
     {
       "id": "manscaped-1997439614439990-01-4b5cae",
@@ -740,7 +932,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_1997439614439990_adstart-2025-10-22_creative-01_video.mp4?updatedAt=1792821640473&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 1997439614439990, variation 01"
+      "alt": "MANSCAPED advertising creative 1997439614439990, variation 01",
+      "strategy": {
+        "title": "Turn grooming uncertainty into a demonstration",
+        "hook": "The presenter admits he did not know what to do about ear, nose and eyebrow hair.",
+        "execution": "Mirror footage then shows the two heads being used for different areas. Close-ups of the rotary blade, light and charging features support the move from uncertainty to preparedness. The before-and-after here is confidence with a routine, not a claimed measured transformation.",
+        "cta": "The end card names the Weed Whacker 3.0 Pro and MANSCAPED.com."
+      }
     },
     {
       "id": "manscaped-2602743790109961-01-e8d024",
@@ -754,7 +952,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_2602743790109961_adstart-2025-10-15_creative-01_video.mp4?updatedAt=1792821640467&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 2602743790109961, variation 01"
+      "alt": "MANSCAPED advertising creative 2602743790109961, variation 01",
+      "strategy": {
+        "title": "Make a new finish feel like an event",
+        "hook": "The wish-granting joke introduces the Forged Gold colorway as a special product reveal.",
+        "execution": "Gold hardware close-ups, interchangeable heads and the open case keep the edition’s appearance central. The script explicitly retains the familiar SkinSafe proposition, so the novelty is the finish and presentation rather than a newly invented shaving technology.",
+        "cta": "Online exclusivity, shop-now messaging and free shipping point the viewer to the brand’s website."
+      }
     },
     {
       "id": "manscaped-811242944973772-01-ba53b5",
@@ -768,7 +972,13 @@
       "url": "https://ik.imagekit.io/meehdi/MANSCAPED/Video%20Ads/AdLibNote_MANSCAPED_811242944973772_adstart-2025-10-16_creative-01_video.mp4?updatedAt=1792821640664&tr=orig-true",
       "width": 0,
       "height": 0,
-      "alt": "MANSCAPED advertising creative 811242944973772, variation 01"
+      "alt": "MANSCAPED advertising creative 811242944973772, variation 01",
+      "strategy": {
+        "title": "Connect at-home shaving to an existing expense",
+        "hook": "The presenter introduces herself as a hairstylist and describes discovering the Dome Shaver Pro through a client.",
+        "execution": "The recurring haircut-cost comparison gives the recommendation an economic angle. Head-shaving footage, a close-up of the blade assembly and emptying the hair chamber show use and cleanup. These demonstrations make the convenience argument tangible beyond the presenter’s endorsement.",
+        "cta": "The closing invitation asks viewers to get the tool for an easier head-shaving routine."
+      }
     }
   ],
   "parallax": {
@@ -781,10 +991,10 @@
     "description": "The strongest creative makes the next step feel natural.",
     "generationTool": "Built-in image_gen",
     "generatedAt": "2026-10-25",
-    "background": "https://ik.imagekit.io/meehdi/parallax-background-detail.png",
-    "foreground": "https://ik.imagekit.io/meehdi/parallax-foreground-organic.png",
-    "backgroundFallback": "/assets/parallax-background-detail.png",
-    "foregroundFallback": "/assets/parallax-foreground-organic.png"
+    "background": "https://ik.imagekit.io/meehdi/parallax-lake-v3.png?tr=orig-true",
+    "foreground": "https://ik.imagekit.io/meehdi/parallax-sculpture-v3.png?tr=orig-true",
+    "backgroundFallback": "/assets/parallax-lake-v3.png",
+    "foregroundFallback": "/assets/parallax-sculpture-v3.png"
   },
   "provenance": {
     "confirmedBy": "User",

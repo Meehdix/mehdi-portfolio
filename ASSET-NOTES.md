@@ -25,3 +25,11 @@ Edit the exact transparent parallax foreground. The bottom of the rocky foregrou
 Edit target: the supplied MANSCAPED wordmark image. Background removal only. Preserve the exact black MANSCAPED letterforms, kerning, proportions, cutouts, and small TM symbol. Remove every white background pixel to true transparent alpha, including the spaces and the holes inside letters. Crop the canvas close to the complete wordmark with a small even transparent margin. This is an exact brand asset cleanup, do not redesign or add any text, shadow, outline, glow, backdrop or other graphic. Output a clean flat black wordmark on a genuinely transparent background, no painted checkerboard.
 
 The portraits remain the original supplied images. Earlier composite and intermediate layer assets are retained as references and are not the final displayed parallax plates.
+
+
+## Current approved parallax plates
+The owner approved these newly generated plates. Hero portraits and their delivery settings remain unchanged.
+- `parallax-lake-v3.png`: 1672 x 941 RGB; https://ik.imagekit.io/meehdi/parallax-lake-v3.png?tr=orig-true
+- `parallax-sculpture-v3.png`: 1672 x 941 RGBA; https://ik.imagekit.io/meehdi/parallax-sculpture-v3.png?tr=orig-true
+Local copies provide fallbacks. These are native generator dimensions, not 4K.
+Generation: built-in imagegen. Lake brief: new Icelandic alpine glacial lake at blue hour, open navy sky, naturally stratified basalt shoreline, jagged mountains, realistic ripples and reflections, navy/slate/silver, no text or sci-fi objects. Foreground brief: transparent wide cutout, brushed silver ribbon arch at right, dark basalt ledge with mineral grain and fissures, irregular hanging underside with clear bottom margin, soft blue-hour light, no background or text. The foreground overlaps the following section outside the clipped background viewport.
