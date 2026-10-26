@@ -1352,7 +1352,8 @@ summary::-webkit-details-marker {
      reserving a wide fixed panel around portrait and square assets. */
   grid-template-columns: minmax(0, max-content) minmax(320px, 1fr);
   align-items: start;
-  max-height: calc(100svh - 150px);
+  height: fit-content;
+  min-height: 0;
 }
 .dialog-media {
   /* Let the media define its own box. This prevents portrait and square
@@ -2572,13 +2573,14 @@ summary::-webkit-details-marker {
   }
   .dialog-columns {
     grid-template-columns: 1fr;
-    max-height: none;
+    height: fit-content;
+    min-height: 0;
   }
   .dialog-media {
     width: fit-content;
     min-height: 0;
     padding: 0;
-    max-height: 55svh;
+    height: fit-content;
     justify-self: center;
   }
   .dialog-media img,
