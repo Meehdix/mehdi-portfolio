@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
-import type { PointerEvent as ReactPointerEvent, ReactNode } from "react";
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
+import type { CSSProperties, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -846,7 +846,21 @@ function CreativeModal({
   navigate: (direction: number) => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const mediaRef = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
+  const [mediaSize, setMediaSize] = useState({ id: "", height: 0 });
+  useLayoutEffect(() => {
+    if (!item || !mediaRef.current) return;
+    const media = mediaRef.current;
+    const measure = () => {
+      const height = Math.ceil(media.getBoundingClientRect().height);
+      if (height > 0) setMediaSize({ id: item.id, height });
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(media);
+    measure();
+    return () => observer.disconnect();
+  }, [item?.id, failed]);
   useEffect(() => {
     if (item) {
       dialog.current?.showModal();
@@ -893,8 +907,11 @@ function CreativeModal({
               <X />
             </button>
           </header>
-          <div className="dialog-columns">
-            <div className="dialog-media">
+          <div
+            className="dialog-columns"
+            style={{ "--media-height": mediaSize.id === item.id ? `${mediaSize.height}px` : "auto" } as CSSProperties}
+          >
+            <div className="dialog-media" ref={mediaRef}>
               {failed ? (
                 <div className="playback-error">
                   <p>This media could not load in the player.</p>
