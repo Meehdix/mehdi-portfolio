@@ -1348,7 +1348,9 @@ summary::-webkit-details-marker {
 }
 .dialog-columns {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  /* The media column follows the creative's rendered width instead of
+     reserving a wide fixed panel around portrait and square assets. */
+  grid-template-columns: minmax(0, max-content) minmax(320px, 1fr);
   align-items: start;
   max-height: calc(100svh - 150px);
 }
@@ -1365,7 +1367,7 @@ summary::-webkit-details-marker {
   padding: 0;
   overflow: hidden;
   background: transparent;
-  justify-self: center;
+  justify-self: start;
   align-self: start;
 }
 .dialog-media img,
