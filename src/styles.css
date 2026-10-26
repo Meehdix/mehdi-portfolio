@@ -1350,6 +1350,7 @@ summary::-webkit-details-marker {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   align-items: start;
+  max-height: calc(100svh - 150px);
 }
 .dialog-media {
   /* Let the media define its own box. This prevents portrait and square
@@ -1382,6 +1383,9 @@ summary::-webkit-details-marker {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  max-height: calc(100svh - 150px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .notes-copy {
   padding: 26px 0;
@@ -2566,6 +2570,7 @@ summary::-webkit-details-marker {
   }
   .dialog-columns {
     grid-template-columns: 1fr;
+    max-height: none;
   }
   .dialog-media {
     width: fit-content;
@@ -2583,6 +2588,8 @@ summary::-webkit-details-marker {
   }
   .dialog-notes {
     padding: 21px 20px;
+    max-height: none;
+    overflow: visible;
   }
   .notes-copy {
     padding-top: 23px;
