@@ -1430,7 +1430,7 @@ summary::-webkit-details-marker {
   margin: 4px 0 0;
 }
 .dialog-notes > .glass-button {
-  margin-top: auto;
+  margin-top: 24px;
   font-size: 11px;
   padding: 11px 21px;
 }
